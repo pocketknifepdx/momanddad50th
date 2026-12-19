@@ -159,17 +159,15 @@
         </div>
       </fieldset>
       <div id="guest-fields" hidden>
-        <div class="row">
-          <div class="field">
-            <label for="partySize">How many in your party?</label>
-            <select id="partySize" name="partySize">
-              <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="guestNames">Guest names <span class="opt">(optional)</span></label>
-            <input type="text" id="guestNames" name="guestNames" placeholder="Who's coming with you?">
-          </div>
+        <div class="field">
+          <label for="partySize">How many people, including yourself, will be attending?</label>
+          <select id="partySize" name="partySize" style="max-width:160px">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="guestNames">Names of everyone coming <span class="opt">(optional)</span></label>
+          <input type="text" id="guestNames" name="guestNames" placeholder="Who's coming with you?">
         </div>
         <div class="field">
           <label for="song">Request a song <span class="opt">(bonus points for 1976)</span></label>

@@ -10,7 +10,7 @@
  */
 
 var PHOTO_FOLDER_NAME = 'Kitty & Herb 50th — Guest Photos';
-var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Party Size','Guest Names','Song Request','Dietary Notes','Message for Kitty & Herb'];
+var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Total Attending','Guest Names','Song Request','Dietary Notes','Message for Kitty & Herb'];
 var PHOTO_HEADERS = ['Timestamp','From','When','Caption','File ID','File Link','Show'];
 
 /** Run this once from the editor (select "setup" → Run) to create tabs + photo folder. */
