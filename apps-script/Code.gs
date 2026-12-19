@@ -45,7 +45,7 @@ function doPost(e) {
 }
 
 function saveRsvp_(p) {
-  if (!p.name || !p.email || !p.attending) return { ok: false, error: 'Missing required fields' };
+  if (!p.name || !(p.email || p.phone) || !p.attending) return { ok: false, error: 'Missing required fields' };
   var sh = prepSheet_(SpreadsheetApp.getActiveSpreadsheet(), 'RSVPs', RSVP_HEADERS);
   var yes = p.attending === 'Yes';
   sh.appendRow([
