@@ -1,0 +1,32 @@
+[build]
+  publish = "site"
+
+# The joke domain: anything on kmoandjeff1976.com bounces to the real site.
+# (Add kmoandjeff1976.com as a "domain alias" on this Netlify site for these to kick in.)
+[[redirects]]
+  from = "https://kmoandjeff1976.com/*"
+  to = "https://kittyandherb50th.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.kmoandjeff1976.com/*"
+  to = "https://kittyandherb50th.com/:splat"
+  status = 301
+  force = true
+
+# Friendly short links
+[[redirects]]
+  from = "/rsvp"
+  to = "/#rsvp"
+  status = 302
+
+[[redirects]]
+  from = "/photos"
+  to = "/photos.html"
+  status = 200
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
