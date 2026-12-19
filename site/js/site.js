@@ -12,6 +12,10 @@
   document.querySelectorAll('[data-show-if]').forEach(function(el){
     if (P[el.getAttribute('data-show-if')]) el.hidden = false;
   });
+  document.querySelectorAll('[data-mailto]').forEach(function(el){
+    var v = P[el.getAttribute('data-mailto')];
+    if (v) { el.href = 'mailto:' + v; el.textContent = v; }
+  });
   // Photo slots: show the real photo if the file exists, else keep the illustrated placeholder
   document.querySelectorAll('img.photo').forEach(function(img){
     function gone(){ img.remove(); }
