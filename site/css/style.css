@@ -286,3 +286,6 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 .nav .brand img{height:46px}
 @media (min-width:600px){.disco{width:96px;top:-10px}.disco::before{height:56px}}
 @media (min-width:900px){.hero{padding-top:72px}.disco{width:140px;top:-2px}.disco::before{height:60px}.nav .brand img{height:52px}}
+/* room under the hero polaroid (beats .polaroid{margin:0}) */
+.hero .hero-photo{margin:8px 0 72px}
+@media (min-width:900px){.hero .hero-photo{margin:0 0 80px}}
