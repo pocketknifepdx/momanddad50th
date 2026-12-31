@@ -107,7 +107,7 @@ def mark(ink, fill, bg=None):
     b += f'<circle cx="300" cy="300" r="244" fill="none" stroke="url(#g)" stroke-width="10"/>'
     b += sunset(cx, 318, 196, 30, BANDS)
     b += f'<rect x="92" y="314" width="416" height="10" rx="5" fill="url(#g)"/>'
-    f, _ = name_block('50', 104, cx, 304, C['hot'], ink)
+    f, _ = name_block('50', 150, cx-6, 280, C['hot'], ink)
     b += f
     kh, _ = name_block('K&J', 150, cx-6, 472, C['hot'], ink)
     b += kh
