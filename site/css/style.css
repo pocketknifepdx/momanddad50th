@@ -300,3 +300,5 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 .gallery .dl-link{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:6px;border:2px solid var(--plum);border-radius:999px;font-weight:700;font-size:15px;color:var(--plum);text-decoration:none;background:#fff}
 .lightbox .dl{max-width:280px;margin:4px auto 0}
 .lightbox p:empty{display:none}
+/* parent photos: anchor to the top so heads are never cropped */
+.slot > img.photo{object-position:50% 0}
