@@ -10,7 +10,7 @@
  */
 
 var PHOTO_FOLDER_NAME = 'Kathi & Jeff 50th — Guest Photos';
-var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Total Attending','Guest Names','Song Request','Dietary Notes','Message for Kathi & Jeff'];
+var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Total Attending','Guest Names','Song Request','Message for Kathi & Jeff'];
 var PHOTO_HEADERS = ['Timestamp','From','When','Caption','File ID','File Link','Show'];
 
 /** Run this once from the editor (select "setup" → Run) to create tabs + photo folder. */
@@ -50,7 +50,7 @@ function saveRsvp_(p) {
   var yes = p.attending === 'Yes';
   sh.appendRow([
     new Date(), clean_(p.name), clean_(p.email), clean_(p.phone), p.attending === 'Yes' ? 'Yes' : 'No',
-    yes ? Number(p.partySize || 1) : 0, clean_(p.guestNames), clean_(p.song), clean_(p.dietary), clean_(p.message)
+    yes ? Number(p.partySize || 1) : 0, clean_(p.guestNames), clean_(p.song), clean_(p.message)
   ]);
   return { ok: true };
 }
@@ -85,7 +85,7 @@ function prepSheet_(ss, name, headers) {
     var first = ss.getSheets()[0];
     sh = (name === 'RSVPs' && first.getLastRow() <= 1) ? first.setName(name) : ss.insertSheet(name);
   }
-  if (sh.getRange(1, 1).getValue() !== headers[0]) sh.getRange(1, 1, 1, headers.length).setValues([headers]);
+  sh.getRange(1, 1, 1, headers.length).setValues([headers]);
   sh.getRange(1, 1, 1, headers.length).setFontWeight('bold').setBackground('#3B2416').setFontColor('#F6EAD3');
   sh.setFrozenRows(1);
   return sh;
