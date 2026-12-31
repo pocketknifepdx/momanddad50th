@@ -100,6 +100,7 @@
     });
   });
 
+  function dlUrl(id){ return 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(id); }
   function thumb(id, w){ return 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w' + w; }
 
   function render(){
@@ -112,6 +113,11 @@
       var cap = document.createElement('figcaption');
       if (p.caption) { var b = document.createElement('b'); b.textContent = p.caption; cap.appendChild(b); }
       cap.appendChild(document.createTextNode('from ' + (p.by || 'a guest')));
+      var dl = document.createElement('a');
+      dl.className = 'dl-link'; dl.href = dlUrl(p.id); dl.target = '_blank'; dl.rel = 'noopener';
+      dl.textContent = '\u2b07 Download';
+      dl.addEventListener('click', function(e){ e.stopPropagation(); });
+      cap.appendChild(dl);
       fig.append(img, cap);
       fig.addEventListener('click', function(){ openLb(p); });
       gallery.appendChild(fig);
@@ -131,6 +137,7 @@
   function openLb(p){
     lbImg.src = thumb(p.id, 1800); lbImg.alt = p.caption || '';
     lbP.textContent = (p.caption ? p.caption + ' \u2014 ' : '') + 'from ' + (p.by || 'a guest');
+    lb.querySelector('.dl').href = dlUrl(p.id);
     lb.classList.add('open'); lb.querySelector('button').focus();
   }
   function closeLb(){ lb.classList.remove('open'); lbImg.src = ''; }
