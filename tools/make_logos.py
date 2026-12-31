@@ -109,10 +109,8 @@ def mark(ink, fill, bg=None):
     b += f'<rect x="92" y="314" width="416" height="10" rx="5" fill="url(#g)"/>'
     f, _ = name_block('50', 104, cx, 304, C['hot'], ink)
     b += f
-    kh, _ = name_block('K&J', 112, cx, 442, C['hot'], ink)
+    kh, _ = name_block('K&J', 150, cx, 488, C['hot'], ink)
     b += kh
-    y, _ = text('dm700', 'CLASS OF \u201976', 26, cx, 492, ink, track=220)
-    b += y
     b += sparkle(470, 150, 22) + sparkle(130, 170, 16)
     return svg(600, 600, b, bg)
 
