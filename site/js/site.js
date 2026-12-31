@@ -18,9 +18,10 @@
   });
   // Photo slots: show the real photo if the file exists, else keep the illustrated placeholder
   document.querySelectorAll('img.photo').forEach(function(img){
-    function gone(){ img.remove(); }
-    if (img.complete && img.naturalWidth === 0) gone();
-    else img.addEventListener('error', gone);
+    function gone(){ if (img.parentNode) img.remove(); }
+    img.addEventListener('error', gone);
+    // only treat it as missing once the browser has really finished trying
+    window.addEventListener('load', function(){ if (img.complete && img.naturalWidth === 0) gone(); });
   });
   // Year in footer
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
