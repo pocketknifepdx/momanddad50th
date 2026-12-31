@@ -93,7 +93,7 @@ def primary(ink, sub, bg=None, inner=None, year=None):
     b += f'<rect x="{cx-440}" y="398" width="880" height="12" rx="6" fill="url(#g)"/>'
     for (x, y, r) in [(cx-400, 150, 34), (cx+380, 120, 26), (cx+440, 300, 18), (cx-455, 300, 16), (cx-330, 60, 14)]:
         b += sparkle(x, y, r)
-    n, _ = name_block('Kitty & Herb', 150, cx, 600, C['hot'], ink)
+    n, _ = name_block('Kathi & Jeff', 150, cx, 600, C['hot'], ink)
     b += n
     t1, _ = text('dm700', 'THE GOLDEN ANNIVERSARY PROM', 40, cx, 692, sub, track=220)
     b += t1
@@ -109,7 +109,7 @@ def mark(ink, fill, bg=None):
     b += f'<rect x="92" y="314" width="416" height="10" rx="5" fill="url(#g)"/>'
     f, _ = name_block('50', 104, cx, 304, C['hot'], ink)
     b += f
-    kh, _ = name_block('K&H', 112, cx, 442, C['hot'], ink)
+    kh, _ = name_block('K&J', 112, cx, 442, C['hot'], ink)
     b += kh
     y, _ = text('dm700', 'CLASS OF \u201976', 26, cx, 492, ink, track=220)
     b += y
@@ -118,7 +118,7 @@ def mark(ink, fill, bg=None):
 
 def wordmark(ink, sub):
     W, H = 1400, 280; cx = 700
-    n, _ = name_block('Kitty & Herb', 150, cx, 165, C['hot'], ink)
+    n, _ = name_block('Kathi & Jeff', 150, cx, 165, C['hot'], ink)
     t, _ = text('dm700', 'THE GOLDEN ANNIVERSARY PROM  \u2022  1976\u20132026', 34, cx, 250, sub, track=200)
     return svg(W, H, n + t + sparkle(1290, 50, 26) + sparkle(110, 60, 18))
 

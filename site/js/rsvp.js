@@ -40,7 +40,7 @@
         if (!res.ok) throw new Error(res.error || 'Something went wrong');
         var attending = data.get('attending') === 'Yes';
         form.innerHTML = '<div class="thanks" tabindex="-1"><h3>' + (attending ? 'See you on the dance floor!' : 'We\u2019ll miss you!') +
-          '</h3><p>' + (attending ? 'Your RSVP is in. Thank you! There\u2019s nothing else you need to do. Start practicing your slow dance.' : 'Thanks for letting us know. Feel free to leave Kitty & Herb a note on the photo page.') +
+          '</h3><p>' + (attending ? 'Your RSVP is in. Thank you! There\u2019s nothing else you need to do. Start practicing your slow dance.' : 'Thanks for letting us know. Feel free to leave Kathi & Jeff a note on the photo page.') +
           '</p><p><a class="btn gold" href="photos.html">Share a photo</a></p></div>';
         form.scrollIntoView({behavior:'smooth', block:'start'}); var t = form.querySelector('.thanks'); if (t) t.focus({preventScroll:true});
       })

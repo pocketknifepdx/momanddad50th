@@ -1,4 +1,4 @@
-# Kitty & Herb's 50th Anniversary Prom 🪩
+# Kathi & Jeff's 50th Anniversary Prom 🪩
 
 Event site for **kittyandherb50th.com** (and the joke domain **kmoandjeff1976.com**, which redirects here).
 Plain HTML/CSS/JS, no build step. Netlify publishes the `site/` folder.
@@ -12,14 +12,14 @@ Plain HTML/CSS/JS, no build step. Netlify publishes the `site/` folder.
 ## Edit the party details
 Everything lives in **`site/js/config.js`**: date, time, venue, address, map link, RSVP-by date, dress code, contact line, and the Google Apps Script URL. Blank values show "coming soon" text.
 
-## Add photos of Kitty & Herb
+## Add photos of Kathi & Jeff
 Put `hero.jpg`, `then-1976.jpg` and `now-2026.jpg` in `site/assets/photos/`. They replace the placeholders automatically.
 
 ## RSVPs + photo uploads (Google Sheet + Drive), one-time setup (~5 min)
-1. Open the **Kitty & Herb 50th Prom — RSVPs** Google Sheet.
+1. Open the **Kathi & Jeff 50th Prom — RSVPs** Google Sheet.
 2. **Extensions → Apps Script**. Delete what's there, paste in `apps-script/Code.gs`, save.
 3. In the function dropdown pick **setup**, click **Run**, and approve the permissions (Google will warn it's an unverified app since you wrote it: *Advanced → Go to project*).
-   This creates the `Photos` tab and a Drive folder called *Kitty & Herb 50th — Guest Photos*.
+   This creates the `Photos` tab and a Drive folder called *Kathi & Jeff 50th — Guest Photos*.
 4. **Deploy → New deployment →** type **Web app**. Execute as: **Me**. Who has access: **Anyone**. Deploy and copy the URL ending in `/exec`.
 5. Paste that URL into `endpoint` in `site/js/config.js`, commit, push. Done.
 

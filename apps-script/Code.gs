@@ -1,7 +1,7 @@
 /**
- * Kitty & Herb 50th Anniversary Prom — RSVP + Photo Wall backend
+ * Kathi & Jeff 50th Anniversary Prom — RSVP + Photo Wall backend
  * ---------------------------------------------------------------
- * Lives inside the "Kitty & Herb 50th Prom — RSVPs" Google Sheet
+ * Lives inside the "Kathi & Jeff 50th Prom — RSVPs" Google Sheet
  * (Extensions → Apps Script). See README.md for the 5-minute setup.
  *
  *  - RSVPs land in the "RSVPs" tab.
@@ -9,8 +9,8 @@
  *    To hide a photo from the website, set its "Show" cell to FALSE.
  */
 
-var PHOTO_FOLDER_NAME = 'Kitty & Herb 50th — Guest Photos';
-var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Total Attending','Guest Names','Song Request','Dietary Notes','Message for Kitty & Herb'];
+var PHOTO_FOLDER_NAME = 'Kathi & Jeff 50th — Guest Photos';
+var RSVP_HEADERS  = ['Timestamp','Name','Email','Phone','Attending','Total Attending','Guest Names','Song Request','Dietary Notes','Message for Kathi & Jeff'];
 var PHOTO_HEADERS = ['Timestamp','From','When','Caption','File ID','File Link','Show'];
 
 /** Run this once from the editor (select "setup" → Run) to create tabs + photo folder. */
@@ -25,7 +25,7 @@ function setup() {
 function doGet(e) {
   var action = (e && e.parameter && e.parameter.action) || '';
   if (action === 'photos') return json_({ ok: true, photos: listPhotos_() });
-  return json_({ ok: true, hello: 'Kitty & Herb 50th' });
+  return json_({ ok: true, hello: 'Kathi & Jeff 50th' });
 }
 
 function doPost(e) {
