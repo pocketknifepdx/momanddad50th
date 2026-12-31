@@ -292,3 +292,7 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 /* hero names: "Kathi" / "& Jeff" on two lines; padding keeps the J's swash from clipping */
 .hero h1 .ln{display:block}
 .hero h1{padding:0 .12em;margin:0 -.12em}
+/* four detail cards: 2 x 2 on tablets and up */
+.card:nth-child(4){box-shadow:6px 6px 0 var(--mint)}
+@media (min-width:600px){.cards{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.cards{grid-template-columns:1fr 1fr}.card:nth-child(4){box-shadow:8px 8px 0 var(--mint)}}
