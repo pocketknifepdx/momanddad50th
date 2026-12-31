@@ -26,7 +26,8 @@
   to = "/photos.html"
   status = 200
 
+# Always check for a fresh copy so updated logos and copy show up right away.
 [[headers]]
-  for = "/assets/*"
+  for = "/*"
   [headers.values]
-    Cache-Control = "public, max-age=604800"
+    Cache-Control = "public, max-age=0, must-revalidate"
