@@ -289,3 +289,6 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 /* room under the hero polaroid (beats .polaroid{margin:0}) */
 .hero .hero-photo{margin:8px 0 72px}
 @media (min-width:900px){.hero .hero-photo{margin:0 0 80px}}
+/* hero names: "Kathi" / "& Jeff" on two lines; padding keeps the J's swash from clipping */
+.hero h1 .ln{display:block}
+.hero h1{padding:0 .12em;margin:0 -.12em}
