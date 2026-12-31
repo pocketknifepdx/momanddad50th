@@ -4,7 +4,7 @@
    =========================================================== */
 window.PROM = {
   // Paste the Google Apps Script "Web app" URL here (ends in /exec)
-  endpoint: "",
+  endpoint: "https://script.google.com/macros/s/AKfycbyKlUBQDWN6kynXJ_RPucQfAhEW3fQK5aFYMk31VOF99OMqvDMmC9-Crogy1DE9bU2O/exec",
 
   date: "Saturday, February 6, 2027",            // e.g. "Saturday, June 12, 2027"
   time: "6 PM to 11 PM",            // e.g. "6:00 – 11:00 PM"
