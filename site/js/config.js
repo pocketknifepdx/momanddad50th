@@ -7,7 +7,7 @@ window.PROM = {
   endpoint: "",
 
   date: "Saturday, February 6, 2027",            // e.g. "Saturday, June 12, 2027"
-  time: "6 PM until late (Eastern)",            // e.g. "6:00 – 11:00 PM"
+  time: "6 PM to 11 PM",            // e.g. "6:00 – 11:00 PM"
   venue: "Fuller Road Banquet Hall",           // e.g. "The Grand Ballroom"
   address: "342 Central Ave, Albany, NY 12205",         // e.g. "123 Main St, Portland, OR"
   mapUrl: "https://www.google.com/maps/search/?api=1&query=342+Central+Ave,+Albany,+NY+12205",          // Google Maps link to the venue
