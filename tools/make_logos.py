@@ -95,7 +95,7 @@ def primary(ink, sub, bg=None, inner=None, year=None):
         b += sparkle(x, y, r)
     n, _ = name_block('Kathi & Jeff', 150, cx, 600, C['hot'], ink)
     b += n
-    t1, _ = text('dm700', 'THE GOLDEN ANNIVERSARY PROM', 40, cx, 692, sub, track=220)
+    t1, _ = text('dm700', 'THE GOLDEN “SENIOR” PROM', 40, cx, 692, sub, track=220)
     b += t1
     t2, _ = text('fr900', '1976  \u2022  2026', 58, cx, 790, year or ink, track=60)
     b += t2
@@ -119,7 +119,7 @@ def mark(ink, fill, bg=None):
 def wordmark(ink, sub):
     W, H = 1400, 280; cx = 700
     n, _ = name_block('Kathi & Jeff', 150, cx, 165, C['hot'], ink)
-    t, _ = text('dm700', 'THE GOLDEN ANNIVERSARY PROM  \u2022  1976\u20132026', 34, cx, 250, sub, track=200)
+    t, _ = text('dm700', 'THE GOLDEN “SENIOR” PROM  \u2022  1976\u20132026', 34, cx, 250, sub, track=200)
     return svg(W, H, n + t + sparkle(1290, 50, 26) + sparkle(110, 60, 18))
 
 def disco(size=600):
