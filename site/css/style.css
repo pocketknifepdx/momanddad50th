@@ -306,3 +306,6 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 .slot.wide{aspect-ratio:2789/2313}
 .slot.wide > img.photo{object-fit:contain;object-position:50% 50%}
 .pair{align-items:flex-start}
+/* 2026 photo: shown whole at its own shape */
+.slot.now{aspect-ratio:1200/996}
+.slot.now > img.photo{object-fit:contain;object-position:50% 50%}
