@@ -13,7 +13,7 @@ Plain HTML/CSS/JS, no build step. Netlify publishes the `site/` folder.
 Everything lives in **`site/js/config.js`**: date, time, venue, address, map link, RSVP-by date, dress code, contact line, and the Google Apps Script URL. Blank values show "coming soon" text.
 
 ## Add photos of Kathi & Jeff
-Put `hero.jpg`, `then-1976.jpg` and `now-2026.jpg` in `site/assets/photos/`. They replace the placeholders automatically.
+The wedding photo is `wedding-1976.jpg` (top polaroid and the 1976 spot). Put `now-2026.jpg` in `site/assets/photos/`. They replace the placeholders automatically.
 
 ## RSVPs + photo uploads (Google Sheet + Drive), one-time setup (~5 min)
 1. Open the **Kathi & Jeff 50th Prom — RSVPs** Google Sheet.

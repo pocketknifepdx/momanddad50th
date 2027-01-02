@@ -1,8 +1,3 @@
-Drop family photos here with these exact names and they appear on the site automatically
-(until then, the illustrated placeholders show):
-
-- hero.jpg       big polaroid at the top (portrait, about 4:5)
-- then-1976.jpg  "1976" polaroid (square)
-- now-2026.jpg   "2026" polaroid (square)
-
-Keep each under ~500 KB (around 1600px on the long side is plenty).
+Photos for the site
+- wedding-1976.jpg  Sept 18, 1976 wedding photo, used in the top polaroid and the 1976 spot (shown whole, landscape)
+- now-2026.jpg      "2026" polaroid (square); add it and it replaces the placeholder

@@ -302,3 +302,7 @@ a:focus-visible,button:focus-visible,.drop:focus-visible{outline:4px solid var(-
 .lightbox p:empty{display:none}
 /* parent photos: anchor to the top so heads are never cropped */
 .slot > img.photo{object-position:50% 0}
+/* wedding photo: show the whole picture at its own shape, no cropping */
+.slot.wide{aspect-ratio:2789/2313}
+.slot.wide > img.photo{object-fit:contain;object-position:50% 50%}
+.pair{align-items:flex-start}
